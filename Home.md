@@ -1,1 +1,1 @@
-Velkommen til OneDoor wiki!
+Velkommen til OneDoor's wiki!
