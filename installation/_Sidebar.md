@@ -1,0 +1,1 @@
+[Forside](Home) -> Installation
