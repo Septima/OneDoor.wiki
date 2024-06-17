@@ -1,5 +1,3 @@
 **Velkommen til OneDoor's wiki!**  
 
-Under udarbejdelse!
-
-Denne wiki kommer til at indeholde vejledninger til installation, konfiguration og vedligehold
+Læs om Installation og Opgradering - Væl menu i højresiden

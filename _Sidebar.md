@@ -4,7 +4,8 @@ Vedligehold og opgradering
 * [Kopiering af test-site til produktion](wiki/CopyTest2Prod)
 * [Opgradering ved nye versioner](wiki/upgrade)
 
-Konfiguration  
+<!--- 
+* Konfiguration  
 * [Basal konfiguration](wiki/BasicConfiguration)
 * [Standard.moduler](wiki/StandardModules)
 * [Søg i Egne data](wiki/OwnData)
@@ -12,3 +13,5 @@ Konfiguration
   * [pgIndex](wiki/PgIndex)
   * [JSON- og geoJSONfiler](JsonSearch)
   * [REST](RestSearch)
+
+ --->
