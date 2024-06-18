@@ -22,7 +22,7 @@ Create an install folder. E.g ```C:\onedoor\sites\onedoor-test.minkommune.dk```
 
 Download and extract desired onedoor version  https://github.com/Septima/OneDoor/archive/refs/tags/1.17.0.zip (change version number) to your install folder.
 
-In a command prompt,navigate to install folder and execute command:
+In a command prompt, navigate to install folder and execute command:
 
 ```
 yarn 
@@ -58,7 +58,7 @@ IIS Manager
   ![image](https://github.com/Septima/onedoor-server/assets/3736091/3a3e2758-cf5a-40be-9ffc-0fa89dc49b34)
 
 Test in browser
-- Test url onedoor-test.minkommune.dk in favourtite browser
+- Test url onedoor-test.minkommune.dk in favourite browser
 
 
 The web.config in the install folder should look something like this:
