@@ -111,9 +111,50 @@ The web.config in the install folder should look something like this:
 				</rule>
 			</rules>
 		</rewrite>
+    <security>
+
+    <!-- FOR SSO -->
+      <authentication>
+        <!-- ONLY Kerberos – no NTLM = no Windows Security popup -->
+        <windowsAuthentication enabled="true" useKernelMode="true" useAppPoolCredentials="true">
+          <providers>
+            <clear />
+            <add value="Negotiate" />
+          </providers>
+          <extendedProtection tokenChecking="None" />
+        </windowsAuthentication>
+
+        <anonymousAuthentication enabled="false" />
+        <basicAuthentication enabled="false" />
+      </authentication>
+
+    </security>
+
 	</system.webServer>
+
+
 </configuration>
 ```
+## For SSO 
+
+If SSO used in web.config:
+
+IT afdeling skal aktivere dette med følgende kommandoer:
+
+setspn -s HTTP/test-onedoor.hvidovre.dk onedoorsrv01$
+setspn -s HTTP/test-onedoor.hvidovre.dk onedoorsrv01
+setspn -s HTTP/onedoor.hvidovre.dk onedoorsrv01$
+setspn -s HTTP/onedoor.hvidovre.dk onedoorsrv01
+
+Disse kommandoer registrerer SPN'er (Service Principal Names) i Active Directory for Kerberos SSO:
+
+setspn -s HTTP/test-onedoor.hvidovre.dk onedoorsrv01$: Tilføjer SPN til serverens computerkonto (med $).
+setspn -s HTTP/test-onedoor.hvidovre.dk onedoorsrv01: Tilføjer samme SPN til serverens brugerkonto (uden $).
+De næste to gør det samme for domænet onedoor.hvidovre.dk.
+
+-s tjekker for duplikater og tilføjer kun hvis fraværende. Dette muliggør Windows Authentication uden login-prompt.
+
+IT afdeling skal også tilføje sites til Local Intranet zone på brugernes PC. 
 
 
 ## Run Onedoor from prompt
