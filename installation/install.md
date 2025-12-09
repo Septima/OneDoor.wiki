@@ -73,6 +73,7 @@ The web.config in the install folder should look something like this:
 	<system.webServer>
 		<iisnode      
 		      node_env="%node_env%"
+                      nodeProcessCommandLine="C:\Program Files\nodejs\node.exe"
 		      nodeProcessCountPerApplication="1"
 		      maxConcurrentRequestsPerProcess="1024"
 		      maxNamedPipeConnectionRetry="100"
