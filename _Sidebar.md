@@ -9,7 +9,7 @@
 
 
 ## Tilpasning
-* [Konfiguration](wiki/Konfiguration)
+* [Konfiguration](https://github.com/Septima/OneDoor/wiki/Konfiguration)
 * [Standard.moduler](wiki/StandardModules)
 * [Søg i Egne data](wiki/OwnData)
   * [Søg i Spatial Suite-data](wiki/S4Index) (s4-index)
