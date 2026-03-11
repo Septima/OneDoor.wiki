@@ -4,7 +4,7 @@
 
 ## Installation
 * [Installationsvejledning](wiki/Installations-vejledning) 
-* [Opgradering ved nye versioner](wiki/upgrade) 
+* [Opgradering ved nye versioner](wiki/opgradering) 
 * [Kopiering af test-site til produktion](https://github.com/Septima/OneDoor/wiki/CopyTest2Prod)
 
 
