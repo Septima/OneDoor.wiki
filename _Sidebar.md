@@ -1,14 +1,14 @@
+# Indhold
 
-
-Vedligehold og opgradering
-* [Installation](wiki/install)  
 * [Dokumentation](wiki/dokumentation)
+
+## Installation
+* [Initial Installation](wiki/install) 
+* [Opgradering ved nye versioner](wiki/upgrade) 
 * [Kopiering af test-site til produktion](wiki/CopyTest2Prod)
-* [Opgradering ved nye versioner](wiki/upgrade)
 
 
-<!--- 
-* Konfiguration  
+## Konfiguration 
 * [Basal konfiguration](wiki/BasicConfiguration)
 * [Standard.moduler](wiki/StandardModules)
 * [Søg i Egne data](wiki/OwnData)
@@ -17,4 +17,3 @@ Vedligehold og opgradering
   * [JSON- og geoJSONfiler](JsonSearch)
   * [REST](RestSearch)
 
- --->
