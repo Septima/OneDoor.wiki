@@ -3,7 +3,7 @@
 * [Dokumentation](wiki/dokumentation)
 
 ## Installation
-* [Initial Installation](wiki/install) 
+* [Initial Installation](https://github.com/Septima/OneDoor/wiki/install) 
 * [Opgradering ved nye versioner](wiki/upgrade) 
 * [Kopiering af test-site til produktion](wiki/CopyTest2Prod)
 
