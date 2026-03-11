@@ -9,7 +9,7 @@
 
 
 ## Tilpasning
-* [Basal konfiguration](wiki/BasicConfiguration)
+* [Konfiguration](wiki/BasicConfiguration)
 * [Standard.moduler](wiki/StandardModules)
 * [Søg i Egne data](wiki/OwnData)
   * [Søg i Spatial Suite-data](wiki/S4Index) (s4-index)
