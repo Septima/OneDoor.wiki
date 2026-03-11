@@ -8,7 +8,7 @@
 * [Kopiering af test-site til produktion](https://github.com/Septima/OneDoor/wiki/CopyTest2Prod)
 
 
-## Konfiguration 
+## Tilpasning
 * [Basal konfiguration](wiki/BasicConfiguration)
 * [Standard.moduler](wiki/StandardModules)
 * [Søg i Egne data](wiki/OwnData)
