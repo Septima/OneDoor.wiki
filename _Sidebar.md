@@ -1,10 +1,10 @@
 
 
 Vedligehold og opgradering
-[Installation](wiki/install)  
-[Dokumentation](wiki/dokumentation)
-[Kopiering af test-site til produktion](wiki/CopyTest2Prod)
-[Opgradering ved nye versioner](wiki/upgrade)
+> * [Installation](wiki/install)  
+> * [Dokumentation](wiki/dokumentation)
+> * [Kopiering af test-site til produktion](wiki/CopyTest2Prod)
+> * [Opgradering ved nye versioner](wiki/upgrade)
 
 
 <!--- 
