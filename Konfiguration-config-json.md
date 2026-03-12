@@ -2,7 +2,7 @@
 
 Øverste konfigurationsfil for OneDoor Server. Læses af septima-search ved opstart og bruges til serverport, CORS, logniveau og frontpage-type. Denne fil ligger øverst i konfigurationshierarkiet.
 
-**Fil:** [config/config.json](https://github.com/Septima/onedoor-server/blob/main/config/config.json) (i onedoor-server-repo)
+**Fil:** config/config.json
 
 ---
 
