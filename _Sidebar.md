@@ -10,6 +10,13 @@
 
 ## Tilpasning
 * [Konfiguration](https://github.com/Septima/OneDoor/wiki/Konfiguration)
+  * [Oversigt](Konfiguration-oversigt)
+  * [config.json](Konfiguration-config-json)
+  * [onedoor/config.yml](Konfiguration-onedoor-config)
+  * [onedoor/style.yml](Konfiguration-onedoor-style)
+  * [configuration/config.yml](Konfiguration-configuration)
+  * [params.yml](Konfiguration-params)
+
 * [Standard.moduler](wiki/StandardModules)
 * [Søg i Egne data](wiki/OwnData)
   * [Søg i Spatial Suite-data](wiki/S4Index) (s4-index)
