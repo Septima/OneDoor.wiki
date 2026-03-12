@@ -13,7 +13,7 @@
   * [Oversigt](Konfiguration-oversigt)
   * [Server indstillinger](Konfiguration-config-json)
   * [Profiler](Konfiguration-profiler)
-  * [configurations](Konfiguration)
+  * [configurations](configurations)
       * [params.yml](Konfiguration-params)
       * [config.yml](Konfiguration-config)
       * [style.yml](Konfiguration-style)
