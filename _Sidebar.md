@@ -11,6 +11,7 @@
 ## Tilpasning
 * [Konfiguration](https://github.com/Septima/OneDoor/wiki/Konfiguration)
   * [Oversigt](Konfiguration-oversigt)
+  * [Profiler](Konfiguration-profiler)
   * [config.json](Konfiguration-config-json)
   * [onedoor/config.yml](Konfiguration-onedoor-config)
   * [onedoor/style.yml](Konfiguration-onedoor-style)
