@@ -13,10 +13,10 @@
   * [Oversigt](Konfiguration-oversigt)
   * [Server indstillinger](Konfiguration-config-json)
   * [Profiler](Konfiguration-profiler)
-  * [onedoor/config.yml](Konfiguration-onedoor-config)
-  * [onedoor/style.yml](Konfiguration-onedoor-style)
   * [configuration/config.yml](Konfiguration-configuration)
   * [params.yml](Konfiguration-params)
+  * [onedoor/config.yml](Konfiguration-onedoor-config)
+  * [onedoor/style.yml](Konfiguration-onedoor-style)
   * [IIS opsætning](https://github.com/Septima/OneDoor/wiki/Konfiguration)
 
 * [Standard.moduler](wiki/StandardModules)
