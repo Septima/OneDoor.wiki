@@ -16,6 +16,7 @@
   * [onedoor/style.yml](Konfiguration-onedoor-style)
   * [configuration/config.yml](Konfiguration-configuration)
   * [params.yml](Konfiguration-params)
+  * [IIS opsætning](https://github.com/Septima/OneDoor/wiki/Konfiguration)
 
 * [Standard.moduler](wiki/StandardModules)
 * [Søg i Egne data](wiki/OwnData)
