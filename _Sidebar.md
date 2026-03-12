@@ -14,8 +14,8 @@
   * [Server indstillinger](Konfiguration-config-json)
   * [Profiler](Konfiguration-profiler)
   * [configurations](configurations)
-      * [params.yml](Konfiguration-params)
       * [config.yml](Konfiguration-config)
+      * [params.yml](Konfiguration-params)
       * [style.yml](Konfiguration-style)
   * [IIS opsætning](https://github.com/Septima/OneDoor/wiki/Konfiguration)
 
