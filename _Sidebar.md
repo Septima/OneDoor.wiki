@@ -1,6 +1,6 @@
 # Indhold
 
-* [Dokumentation](wiki/dokumentation)
+* [Teknisk arkitektur dokumentation](wiki/dokumentation)
 
 ## Installation
 * [Installationsvejledning](https://github.com/Septima/OneDoor/wiki/Installations-vejledning) 
