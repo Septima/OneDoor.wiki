@@ -1,6 +1,6 @@
 # Konfiguration: config/config.json
 
-Øverste konfigurationsfil for OneDoor Server. Læses af septima-search ved opstart og bruges til serverport, CORS, logniveau og frontpage-type. Denne fil ligger øverst i konfigurationshierarkiet.
+Øverste konfigurationsfil for OneDoor Server. Læses af septima-search ved opstart og bruges til serverport, CORS, logniveau og frontpage-type. Denne fil ligger øverst i konfigurationshierarkiet. konfigurationen nedarves til underliggende konfigurationer.
 
 **Fil:** config/config.json
 
