@@ -10,7 +10,7 @@ En configuration-mappe indeholder typisk:
 
 | Fil/mappe | Formål | Påkrævet |
 |-----------|--------|----------|
-| **config.yml** | Hovedkonfiguration: metadata, Faner, import, controller, searchers | Ja |
+| **config.yml** | Hovedkonfiguration: metadata, faner, import, controller, searchers | Ja |
 | **params.yml** | Parametre (kommunekode, credentials, tokens) | Nej – men kræves hvis importeret |
 | **style.yml** | Kortlag, symboler, farver | Nej |
 | **guide.yml** | Hjælpetekster og søgbare vejledninger | Nej |
