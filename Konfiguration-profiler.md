@@ -1,6 +1,8 @@
 # Profiler
 
-Med profiler styres hvilke data og funktioner der er tilgængelige på hver konfiguration, samt hvilke kilder der kan søges i.
+Ved at opdele OneDoor i profiler kan man styrer hvilke data og funktioner der er tilgængelige på hver konfiguration, samt hvilke kilder der kan søges i.
+
+Styringen af profilen foregår i den enkelte profil. Her kan du se hvordan man opretter og fjerne profiler.
 
 ---
 
