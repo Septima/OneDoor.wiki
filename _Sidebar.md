@@ -1,7 +1,7 @@
 # Indhold
 
 ## Quick guide
-  * [Profil forside tekst]()
+  * [Profil forside tekst]
 
 
 ## Installation
