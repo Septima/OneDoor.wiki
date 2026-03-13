@@ -2,6 +2,7 @@
 
 ## Quick guide
   * [Profil forside tekst](Profil-forside-tekst)
+  * [Profil søge ressourcer](Opsætning-af-søge-ressourcer)
 
 
 ## Installation
