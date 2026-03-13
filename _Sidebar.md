@@ -1,6 +1,8 @@
 # Indhold
 
-* [Teknisk arkitektur dokumentation](wiki/dokumentation)
+## Quick guide
+  * [Profil forside tekst]()
+
 
 ## Installation
 * [Installationsvejledning](https://github.com/Septima/OneDoor/wiki/Installations-vejledning) 
@@ -26,3 +28,4 @@
   * [JSON- og geoJSONfiler](JsonSearch)
   * [REST](RestSearch)
 
+* [Teknisk arkitektur dokumentation](wiki/dokumentation)
