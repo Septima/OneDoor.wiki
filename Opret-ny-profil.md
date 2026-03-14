@@ -1,12 +1,12 @@
-# Opret en ny konfiguration
+# Opret en ny Profil
 
 Kort, trin-for-trin guide til at oprette en ny profil under `config/organisations/<org>/configurations/`.
 
 ---
 
-## Trin 1: Kopier en eksisterende profil
+## Trin 1: Kopier en eksisterende konfiguration fra mappen configurations
 
-Kopier en eksisterende mappe som udgangspunkt:
+Kopier en eksisterende mappe som udgangspunkt for den nye profil:
 
 ```
 config/organisations/septima `(kan hedde noget andet)`/configurations/kopi af eksisterende mappe/
