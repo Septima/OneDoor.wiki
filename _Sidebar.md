@@ -4,7 +4,7 @@
   * [Profil forside tekst](Profil-forside-tekst)
   * [Profil søge ressourcer](Opsætning-af-søge-ressourcer)
     * [Gsearch søge ressourcer](Gsearch-ressourcer)
-
+  * [Opret ny profil](Opret-ny-profil)
 
 
 
