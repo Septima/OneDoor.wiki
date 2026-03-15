@@ -184,7 +184,7 @@ Edit the top level config file, config.json
 
 ```json
 {
-  "servername": "Esbjerg test",
+  "servername": "minkommune test",
   "port": 4000,
   "logLevel": "error",
   "frontpage": "tree",
