@@ -162,4 +162,4 @@ For sikkerhed bør credentials **ikke** stå i scriptet – brug miljøvariabler
 | Forkerte data | params.yml med prod-credentials? |
 | CORS-fejl | config.json allow_origins, publicEndpoint |
 
-Se [README](../README.md) for IIS-opsætning og iisnode.
+Se [Installations vejledning](https://github.com/Septima/OneDoor/wiki/Installations-vejledning) for IIS-opsætning og iisnode.
