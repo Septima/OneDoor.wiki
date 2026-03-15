@@ -20,7 +20,7 @@ username: readonly password: [Contact Septima]
 
 Create an install folder. E.g ```C:\onedoor\sites\onedoor-test.minkommune.dk```
 
-Download and extract desired onedoor version  https://github.com/Septima/OneDoor/archive/refs/tags/1.17.0.zip (change version number) to your install folder.
+Download and extract desired onedoor version https://github.com/Septima/OneDoor/releases to your install folder.
 
 In a command prompt, navigate to install folder and execute command:
 
