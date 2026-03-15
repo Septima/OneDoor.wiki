@@ -1,7 +1,7 @@
 # OneDoor wiki
 
 
-[Eksempler på configurationer](github.com/Septima/OneDoor/tree/main/configuration%20examples)
+
 
 Læs mere om OneDoor på [septima.dk](https://septima.dk/showcases/septima-onedoor)
 
