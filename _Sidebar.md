@@ -11,7 +11,7 @@
 ## Installation
 * [Installationsvejledning](https://github.com/Septima/OneDoor/wiki/Installations-vejledning) 
 * [Opgradering ved nye versioner](https://github.com/Septima/OneDoor/wiki/upgrade) 
-* [Kopiering af test-site til produktion](https://github.com/Septima/OneDoor/wiki/CopyTest2Prod)
+* [Kopiering af test-site til produktion](https://github.com/Septima/OneDoor/wiki/Kopier-fra-test-til-produktion)
 
 
 ## Tilpasning
