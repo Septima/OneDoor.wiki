@@ -26,9 +26,11 @@
   * [IIS opsætning](https://github.com/Septima/OneDoor/wiki/Konfiguration)
 
 ## Moduler - Under udarbejdelse
+
 * [Standard.moduler](wiki/StandardModules)
 
 ## Søgning - Under udarbejdelse
+
 * [Søg i Egne data](wiki/OwnData)
   * [Søg i Spatial Suite-data](wiki/S4Index) (s4-index)
   * [pgIndex](wiki/PgIndex)
@@ -36,4 +38,5 @@
   * [REST](RestSearch)
 
 ## Teknisk dokumentation
+
 * [Teknisk arkitektur dokumentation](wiki/dokumentation)
