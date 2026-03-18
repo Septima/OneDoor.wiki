@@ -11,13 +11,5 @@ Fejl, ændringsønsker og spørgsmål [Opret issue](https://github.com/Septima/O
 
 Annonceringer og diskussioner  [Deltag i snakken](https://github.com/Septima/OneDoor/discussions)
 
-___
-OneDoor integrere sømløst til en række applikationer
-- Septima - OneDoor web
-- QGIS
-- SWECO - Spatial Suite
-- Nordiq - WebGIS
-- WSP - NetGIS
-- GeoInfo - Geofokus
-- ESRI - ArcGIS Pro.
+
 
