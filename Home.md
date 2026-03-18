@@ -7,9 +7,9 @@ Læs mere om OneDoor på [septima.dk](https://septima.dk/showcases/septima-onedo
 
 Se en demo af OneDoor her [OneDoor demo](https://onedoor.demo.septima.dk)
 
-Fejl, ændringsønsker og spørgsmål kan oprettes som issues [Opret issue](https://github.com/Septima/OneDoor/issues)
+Fejl, ændringsønsker og spørgsmål [Opret issue](https://github.com/Septima/OneDoor/issues)
 
-Annonceringer og diskussioner finder du her [Deltag i snakken](https://github.com/Septima/OneDoor/discussions)
+Annonceringer og diskussioner  [Deltag i snakken](https://github.com/Septima/OneDoor/discussions)
 
 ___
 OneDoor integrere sømløst til en række applikationer
