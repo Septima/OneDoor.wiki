@@ -1,0 +1,23 @@
+=  OneDoor wiki
+
+== Abonner på Wiki opdateringer 
+https://github.com/Septima/OneDoor/wiki.atom
+
+Github understøtter ikke at få tilsendt en mail når der er opdateringer i Wiki
+
+Hvis du ønsker opdateringer kan du benytte ovenstående link i din favorit RSS feed reader
+
+Hvis ikke du har en RSS feed reader kan du fx benytte denne service: https://blogtrottr.com/
+
+== Mere om OneDoor
+
+Læs mere om OneDoor på [septima.dk](https://septima.dk/showcases/septima-onedoor)
+
+Se en demo af OneDoor her [OneDoor demo](https://onedoor.demo.septima.dk)
+
+Fejl, ændringsønsker og spørgsmål [Opret issue](https://github.com/Septima/OneDoor/issues)
+
+Annonceringer og diskussioner  [Deltag i snakken](https://github.com/Septima/OneDoor/discussions)
+
+
+
