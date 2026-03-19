@@ -5,7 +5,7 @@
   * [Profil søge ressourcer](Opsætning-af-søge-ressourcer)
     * [Gsearch søge ressourcer](Gsearch-ressourcer)
   * [Opret ny profil](Opret-ny-profil)
-  * [Logo opdatering](Logo-opdatering)
+    * [Logo opdatering](Logo-opdatering)
 
 
 
