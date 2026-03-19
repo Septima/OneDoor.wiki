@@ -7,7 +7,7 @@ Github understøtter ikke at få tilsendt en mail når der er opdateringer i Wik
 
 Hvis du ønsker opdateringer kan du benytte ovenstående link i din favorit RSS feed reader
 
-Hvis ikke du har en RSS feed reader kan du fx benytte denne service: https://blogtrottr.com/
+Hvis ikke du har en RSS feed reader kan du fx benytte denne RSS to mail service: https://blogtrottr.com/
 
 ## Abonner på øvrige opdateringer 
 
