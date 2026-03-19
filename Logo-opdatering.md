@@ -18,10 +18,10 @@ Hvis du har dit logo som fil (fx kommunelogo.svg), gør sådan:
 1. **Gem logo-filen** i config-mappen, fx:
    - `assets/mit-logo.svg`
 
-2. **Rediger** `title-content.html` og brug en `<img>`-tag med korrekt URL:
+2. **Rediger** `title-content.html` og brug en `<img>`-tag med korrekt URL (dette er et eksempel fra OneDoor demo. Url vil se anderledes ud i dit miljø):
 
 ```html
-<img src="assets/mit-logo.svg" class="logoimg" aria-hidden="true" alt="Mit logo"/>
+<img src="/api/onedoor/v1/organisations/septima/configurations/01-plus/assets/OneDoor-plus-logo-light.svg" class="logoimg" aria-hidden="true" alt="Mit logo"/>
 <span class="logotext hidden">OneDoor – Min Organisation</span>
 
 
