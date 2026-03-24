@@ -24,11 +24,7 @@ Kort vejledning til at ændre forsideteksten for en configuration.
 
 ---
 
-## Ny profil
 
-Kopier mappen `01-plus` som udgangspunkt, og rediger derefter `assets/index-content.html` i den nye mappe.
-
----
 
 ## Genstart
 
