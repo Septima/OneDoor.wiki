@@ -12,7 +12,7 @@ Kopier en eksisterende mappe som udgangspunkt for den nye profil:
 config/organisations/septima `(kan hedde noget andet)`/configurations/kopi af eksisterende mappe/
     → config/organisations/septima/configurations/min-nye-profil/
 ```
-Eller brug en af [Eksemple på configurationerne i dette Github repo](github.com/Septima/OneDoor/tree/main/configuration%20examples)
+
 
 ---
 
