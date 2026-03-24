@@ -93,4 +93,4 @@ Sørg for at `standardkommune` og `params` stadig importeres i `import.sections`
 | Fejl ved opstart | Er den tilsvarende import tilføjet, og findes den angivne fil? |
 | Søgeren kører ikke | Genstart serveren efter ændringer |
 
-Se [config-config.yml](Konfiguration-config) og [config-redigering-guide](config-redigering-guide.md) for mere information.
+Se [config.yml](Konfiguration-config) og [config-redigering-guide](config-redigering-guide.md) for mere information.
