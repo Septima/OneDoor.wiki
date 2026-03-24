@@ -63,7 +63,7 @@ Se [søgeresourcer](config-søgeresourcer.md).
 
 Rediger `assets/index-content.html` med din egen tekst.
 
-Se [forsidetekst](config-forside-tekst.md).
+Se [forsidetekst](Profil-forside-tekst).
 
 ---
 
