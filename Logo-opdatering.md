@@ -71,8 +71,6 @@ Hold klassen `class="logoimg"` på logo-elementet – den bruges af OneDoor til 
 
 Ændringer vises ved opdatering i browseren (evt. hard refresh med Ctrl+F5). Servergenstart er ikke nødvendig.
 
----
 
-## Ny profil
 
-Hvis du opretter en ny konfiguration, kopier `assets`-mappen fra en eksisterende profil og rediger derefter `title-content.html` og evt. tilføj din logo-fil.
+
