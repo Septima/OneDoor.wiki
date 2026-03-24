@@ -19,7 +19,7 @@ Kort vejledning til at ændre forsideteksten for en configuration.
 ```html
 <h3>Din overskrift</h3>
 <h4>Underskrift</h4>
-<p class="subheader">Din tekst her. Du kan bruge <a href="https://...">links</a>.</p>
+<p class="subheader">Din tekst her. Du kan indsætte links i dette format <a href="https://...">links</a>.</p>
 ```
 
 ---
