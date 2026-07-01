@@ -36,6 +36,7 @@ This should create the following file structure with a default configuration fol
 
 ## Test in node
 
+set CONFIG_DIR=D:\onedoor\sites\test-onedoor.kk.dk\config
 node node_modules\@septima\onedoor-server .
 
 
