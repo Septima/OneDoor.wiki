@@ -46,8 +46,8 @@ Learn more here: https://onedoor.test.septima.dk/guide/iisnode.html
 
 ### Configure IIS
 
-- Install IIS ARR https://www.iis.net/downloads/microsoft/application-request-routing
 - Install IIS URL Rewrite https://www.iis.net/downloads/microsoft/url-rewrite
+- Install IIS ARR https://www.iis.net/downloads/microsoft/application-request-routing
 - Install IIS iisnode https://github.com/Azure/iisnode
 
 IIS Manager
