@@ -1,6 +1,8 @@
 
 ## Installation requirements
 
+DNS er oprettet pc@gmail.commail.google.com
+
 ### Install node.js
 Install Node.js on your server: [https://nodejs.org/](https://nodejs.org/)
 
@@ -29,15 +31,13 @@ yarn
 ```
 This should create the following file structure with a default configuration folder:
 ```
-├── CHANGELOG.md
-├── config
-├── node_modules
 ├── package.json
-├── postinstall.js
-├── README.md
-├── web.config
-└── yarn.lock
 ```
+
+## Test in node
+
+node node_modules\@septima\onedoor-server .
+
 
 ## Run onedoor under IIS on windows
 
