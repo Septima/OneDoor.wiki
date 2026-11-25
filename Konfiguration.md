@@ -1,0 +1,2 @@
+# Kom hurtigt i gang
+
